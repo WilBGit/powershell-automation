@@ -24,6 +24,17 @@
       "tags": ["processes", "monitoring", "operations", "reporting"],
       "dedupe_key": "process-resource-report",
       "sha256": "d496b0bf9d0be54e7af1095cc0adc0086b48fb8338e9cdf758e282159abb65fe"
+    },
+    {
+      "id": "ps-20261202-001",
+      "slug": "report-windows-event-log-alerts",
+      "title": "Report recent Windows event log alerts",
+      "purpose": "Read recent warning, error, and critical events from selected Windows logs and emit a bounded JSON report without modifying event logs",
+      "script": "scripts/report-windows-event-log-alerts.ps1",
+      "created_at": "2026-12-02",
+      "tags": ["windows", "event-logs", "monitoring", "reporting"],
+      "dedupe_key": "windows-event-log-alert-report",
+      "sha256": "8ea67f998e5647647781c5296da039e40d89703ce643e6a9cab7d1f5384a1e1b"
     }
   ]
 }

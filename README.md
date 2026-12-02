@@ -27,6 +27,12 @@ pwsh -File ./scripts/rotate-and-compress-logs.ps1 `
 pwsh -File ./scripts/report-process-resource-usage.ps1 -Top 10 -MinimumWorkingSetMB 100
 ```
 
+`report-windows-event-log-alerts.ps1` reads recent warning, error, and critical entries from selected Windows event logs without changing them. Unavailable logs are returned as errors in the JSON report.
+
+```powershell
+pwsh -File ./scripts/report-windows-event-log-alerts.ps1 -SinceHours 24 -Top 50
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
