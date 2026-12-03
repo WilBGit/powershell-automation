@@ -26,9 +26,9 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$isWindows = ($env:OS -eq 'Windows_NT') -or ($PSVersionTable.PSEdition -eq 'Desktop')
+$runningOnWindows = ($env:OS -eq 'Windows_NT') -or ($PSVersionTable.PSEdition -eq 'Desktop')
 
-if (-not $isWindows) {
+if (-not $runningOnWindows) {
     [pscustomobject]@{
         generated_at = (Get-Date).ToString('o')
         platform = [string]$PSVersionTable.OS

@@ -45,7 +45,7 @@
       "created_at": "2026-12-03",
       "tags": ["windows", "services", "monitoring", "reporting"],
       "dedupe_key": "windows-service-status-report",
-      "sha256": "0dbe0f4fe1925138202fc70374564dc5f7aaa5a140059562674b328c3bf50dcd"
+      "sha256": "28a9ef0b3d3f4ff9976173df8d14072eb48f2875d0a59a7b9d88fc3db1ee7c05"
     }
   ]
 }
