@@ -33,6 +33,12 @@ pwsh -File ./scripts/report-process-resource-usage.ps1 -Top 10 -MinimumWorkingSe
 pwsh -File ./scripts/report-windows-event-log-alerts.ps1 -SinceHours 24 -Top 50
 ```
 
+`report-windows-service-status.ps1` reports Windows service state, startup mode, and process details without starting, stopping, or modifying services.
+
+```powershell
+pwsh -File ./scripts/report-windows-service-status.ps1 -Top 50 -Status Running
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
