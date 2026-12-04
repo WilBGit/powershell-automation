@@ -39,6 +39,12 @@ pwsh -File ./scripts/report-windows-event-log-alerts.ps1 -SinceHours 24 -Top 50
 pwsh -File ./scripts/report-windows-service-status.ps1 -Top 50 -Status Running
 ```
 
+`report-windows-scheduled-task-status.ps1` reports scheduled task state and recent run details without changing Task Scheduler.
+
+```powershell
+pwsh -File ./scripts/report-windows-scheduled-task-status.ps1 -Top 50 -State Running
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
