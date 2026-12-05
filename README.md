@@ -45,6 +45,12 @@ pwsh -File ./scripts/report-windows-service-status.ps1 -Top 50 -Status Running
 pwsh -File ./scripts/report-windows-scheduled-task-status.ps1 -Top 50 -State Running
 ```
 
+`report-windows-network-adapter-status.ps1` reports Windows adapter state, link details, IP addresses, gateways, and DNS servers without changing network configuration. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-network-adapter-status.ps1 -Top 50 -Status Up
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
