@@ -51,6 +51,12 @@ pwsh -File ./scripts/report-windows-scheduled-task-status.ps1 -Top 50 -State Run
 pwsh -File ./scripts/report-windows-network-adapter-status.ps1 -Top 50 -Status Up
 ```
 
+`report-windows-disk-volume-status.ps1` reports Windows volume capacity, free space, file-system details, operational status, and health without changing disks or volumes. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-disk-volume-status.ps1 -Top 50 -HealthStatus Warning
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
