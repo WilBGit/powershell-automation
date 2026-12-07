@@ -79,6 +79,17 @@
       "tags": ["windows", "storage", "monitoring", "reporting"],
       "dedupe_key": "windows-disk-volume-status-report",
       "sha256": "e676653917ffaaa92d46155e6f9ca1c21e1201cd8b07703340df269b736fa725"
+    },
+    {
+      "id": "ps-20261207-001",
+      "slug": "report-windows-installed-software",
+      "title": "Report Windows installed software",
+      "purpose": "Read standard Windows uninstall registry locations and emit a bounded software inventory without changing software or registry values",
+      "script": "scripts/report-windows-installed-software.ps1",
+      "created_at": "2026-12-07",
+      "tags": ["windows", "software", "inventory", "reporting"],
+      "dedupe_key": "windows-installed-software-report",
+      "sha256": "992315c52ca9a96140c47f8e28c89fe96bf8ef65a26f29f536b4dda587c356c5"
     }
   ]
 }

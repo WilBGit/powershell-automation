@@ -57,6 +57,12 @@ pwsh -File ./scripts/report-windows-network-adapter-status.ps1 -Top 50 -Status U
 pwsh -File ./scripts/report-windows-disk-volume-status.ps1 -Top 50 -HealthStatus Warning
 ```
 
+`report-windows-installed-software.ps1` reports installed software from standard Windows uninstall registry locations without uninstalling software or changing registry values. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-installed-software.ps1 -Top 50 -Name 'PowerShell*' -Publisher 'Microsoft*'
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
