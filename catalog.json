@@ -90,6 +90,17 @@
       "tags": ["windows", "software", "inventory", "reporting"],
       "dedupe_key": "windows-installed-software-report",
       "sha256": "992315c52ca9a96140c47f8e28c89fe96bf8ef65a26f29f536b4dda587c356c5"
+    },
+    {
+      "id": "ps-20261208-001",
+      "slug": "report-windows-firewall-profile-status",
+      "title": "Report Windows firewall profile status",
+      "purpose": "Read Windows Defender Firewall profile state, default traffic actions, local policy settings, and logging configuration and emit a bounded JSON report without changing firewall policy",
+      "script": "scripts/report-windows-firewall-profile-status.ps1",
+      "created_at": "2026-12-08",
+      "tags": ["windows", "firewall", "security", "monitoring", "reporting"],
+      "dedupe_key": "windows-firewall-profile-status-report",
+      "sha256": "4ad44b3febba2963073278bafd0023a2fd11a6bedc17d22c03727813f349c487"
     }
   ]
 }

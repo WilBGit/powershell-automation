@@ -63,6 +63,12 @@ pwsh -File ./scripts/report-windows-disk-volume-status.ps1 -Top 50 -HealthStatus
 pwsh -File ./scripts/report-windows-installed-software.ps1 -Top 50 -Name 'PowerShell*' -Publisher 'Microsoft*'
 ```
 
+`report-windows-firewall-profile-status.ps1` reports Windows Defender Firewall profile state, default traffic actions, local policy settings, and logging configuration without changing firewall policy. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-firewall-profile-status.ps1 -Profile Public
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
