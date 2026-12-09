@@ -69,6 +69,12 @@ pwsh -File ./scripts/report-windows-installed-software.ps1 -Top 50 -Name 'PowerS
 pwsh -File ./scripts/report-windows-firewall-profile-status.ps1 -Profile Public
 ```
 
+`report-windows-listening-ports.ps1` reports Windows TCP listening addresses, ports, and owning process details without changing network connections. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-listening-ports.ps1 -Top 50 -LocalPort 443
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

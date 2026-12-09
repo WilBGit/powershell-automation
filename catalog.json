@@ -101,6 +101,17 @@
       "tags": ["windows", "firewall", "security", "monitoring", "reporting"],
       "dedupe_key": "windows-firewall-profile-status-report",
       "sha256": "4ad44b3febba2963073278bafd0023a2fd11a6bedc17d22c03727813f349c487"
+    },
+    {
+      "id": "ps-20261209-001",
+      "slug": "report-windows-listening-ports",
+      "title": "Report Windows TCP listening ports",
+      "purpose": "Read Windows TCP listening endpoints and owning process details and emit a bounded JSON report without changing network configuration",
+      "script": "scripts/report-windows-listening-ports.ps1",
+      "created_at": "2026-12-09",
+      "tags": ["windows", "networking", "security", "monitoring", "reporting"],
+      "dedupe_key": "windows-tcp-listening-port-report",
+      "sha256": "d8725f23fc7021c020f6b37d201c507614722808396612e72f70d2c4b07303d6"
     }
   ]
 }
