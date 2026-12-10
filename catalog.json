@@ -112,6 +112,17 @@
       "tags": ["windows", "networking", "security", "monitoring", "reporting"],
       "dedupe_key": "windows-tcp-listening-port-report",
       "sha256": "d8725f23fc7021c020f6b37d201c507614722808396612e72f70d2c4b07303d6"
+    },
+    {
+      "id": "ps-20261210-001",
+      "slug": "report-windows-local-account-status",
+      "title": "Report Windows local account status",
+      "purpose": "Read local Windows account state and password policy flags and emit a bounded JSON report without changing accounts",
+      "script": "scripts/report-windows-local-account-status.ps1",
+      "created_at": "2026-12-10",
+      "tags": ["windows", "accounts", "security", "inventory", "reporting"],
+      "dedupe_key": "windows-local-account-status-report",
+      "sha256": "f7db90593afa81547a9b3a211f253d654c735ea5928df1c10667f86e8db1a5e8"
     }
   ]
 }

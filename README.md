@@ -75,6 +75,12 @@ pwsh -File ./scripts/report-windows-firewall-profile-status.ps1 -Profile Public
 pwsh -File ./scripts/report-windows-listening-ports.ps1 -Top 50 -LocalPort 443
 ```
 
+`report-windows-local-account-status.ps1` reports local Windows account state and password policy flags without modifying accounts. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-local-account-status.ps1 -Top 50 -Status Disabled
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
