@@ -123,6 +123,17 @@
       "tags": ["windows", "accounts", "security", "inventory", "reporting"],
       "dedupe_key": "windows-local-account-status-report",
       "sha256": "f7db90593afa81547a9b3a211f253d654c735ea5928df1c10667f86e8db1a5e8"
+    },
+    {
+      "id": "ps-20261211-001",
+      "slug": "report-windows-time-synchronization",
+      "title": "Report Windows time synchronization",
+      "purpose": "Read the Windows Time service and bounded w32tm status and peer output and emit a JSON report without changing clock or time configuration",
+      "script": "scripts/report-windows-time-synchronization.ps1",
+      "created_at": "2026-12-11",
+      "tags": ["windows", "time", "synchronization", "monitoring", "reporting"],
+      "dedupe_key": "windows-time-synchronization-report",
+      "sha256": "ff60ac7059d0e67c31f996994d41244b0c392ad836b3356737984bbd70088391"
     }
   ]
 }

@@ -81,6 +81,12 @@ pwsh -File ./scripts/report-windows-listening-ports.ps1 -Top 50 -LocalPort 443
 pwsh -File ./scripts/report-windows-local-account-status.ps1 -Top 50 -Status Disabled
 ```
 
+`report-windows-time-synchronization.ps1` reports the Windows Time service and bounded `w32tm` status and peer queries without changing clock or time configuration. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-time-synchronization.ps1 -TimeoutSeconds 10
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
