@@ -87,6 +87,12 @@ pwsh -File ./scripts/report-windows-local-account-status.ps1 -Top 50 -Status Dis
 pwsh -File ./scripts/report-windows-time-synchronization.ps1 -TimeoutSeconds 10
 ```
 
+`report-windows-system-identity-and-uptime.ps1` reports local Windows computer identity, operating-system build, last boot time, and uptime without changing system state. It returns a platform error outside Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-system-identity-and-uptime.ps1
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

@@ -134,6 +134,17 @@
       "tags": ["windows", "time", "synchronization", "monitoring", "reporting"],
       "dedupe_key": "windows-time-synchronization-report",
       "sha256": "ff60ac7059d0e67c31f996994d41244b0c392ad836b3356737984bbd70088391"
+    },
+    {
+      "id": "ps-20261212-001",
+      "slug": "report-windows-system-identity-and-uptime",
+      "title": "Report Windows system identity and uptime",
+      "purpose": "Read local Windows computer identity, operating-system build, last boot time, and uptime and emit a structured JSON report without changing system state",
+      "script": "scripts/report-windows-system-identity-and-uptime.ps1",
+      "created_at": "2026-12-12",
+      "tags": ["windows", "system", "uptime", "inventory", "reporting"],
+      "dedupe_key": "windows-system-identity-uptime-report",
+      "sha256": "550f33054bf63e7298aef9b5d3fca5a7f4e1cc1df70e3f611a3aaf1ecd3196ec"
     }
   ]
 }
