@@ -145,6 +145,17 @@
       "tags": ["windows", "system", "uptime", "inventory", "reporting"],
       "dedupe_key": "windows-system-identity-uptime-report",
       "sha256": "550f33054bf63e7298aef9b5d3fca5a7f4e1cc1df70e3f611a3aaf1ecd3196ec"
+    },
+    {
+      "id": "ps-20261213-001",
+      "slug": "test-backup-freshness",
+      "title": "Test backup freshness",
+      "purpose": "Check the age and size of a local backup against a recovery point objective and flag missing, empty, stale, or future-dated copies",
+      "script": "scripts/test-backup-freshness.ps1",
+      "created_at": "2026-12-13",
+      "tags": ["backups", "recovery", "monitoring", "operations"],
+      "dedupe_key": "backup-freshness-check",
+      "sha256": "1a82220fc2a862945921439b51d4f6339286fb386fe63ab59d729994723a66ea"
     }
   ]
 }

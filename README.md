@@ -93,6 +93,12 @@ pwsh -File ./scripts/report-windows-time-synchronization.ps1 -TimeoutSeconds 10
 pwsh -File ./scripts/report-windows-system-identity-and-uptime.ps1
 ```
 
+`test-backup-freshness.ps1` checks a completed local backup against age and size limits using PowerShell 7+. It returns 1 for a missing, stale, future-dated or undersized file. It does not test restorability.
+
+```powershell
+pwsh -File ./scripts/test-backup-freshness.ps1 -Path ./nightly.bak -MaxAgeHours 26 -MinimumBytes 1024
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
