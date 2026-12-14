@@ -99,6 +99,12 @@ pwsh -File ./scripts/report-windows-system-identity-and-uptime.ps1
 pwsh -File ./scripts/test-backup-freshness.ps1 -Path ./nightly.bak -MaxAgeHours 26 -MinimumBytes 1024
 ```
 
+`report-windows-print-queue-status.ps1` reports Windows printer status and pending job counts without changing queues or jobs. It requires PowerShell 7 and the PrintManagement module.
+
+```powershell
+pwsh -File ./scripts/report-windows-print-queue-status.ps1 -Name 'Office*' -Top 25
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

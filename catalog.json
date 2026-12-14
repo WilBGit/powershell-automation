@@ -156,6 +156,17 @@
       "tags": ["backups", "recovery", "monitoring", "operations"],
       "dedupe_key": "backup-freshness-check",
       "sha256": "1a82220fc2a862945921439b51d4f6339286fb386fe63ab59d729994723a66ea"
+    },
+    {
+      "id": "ps-20261214-001",
+      "slug": "report-windows-print-queue-status",
+      "title": "Report Windows print queue status",
+      "purpose": "Read Windows printer queue metadata, status, and pending job counts and emit a bounded JSON report without modifying queues or jobs",
+      "script": "scripts/report-windows-print-queue-status.ps1",
+      "created_at": "2026-12-14",
+      "tags": ["windows", "printers", "print-queues", "monitoring", "reporting"],
+      "dedupe_key": "windows-print-queue-status-report",
+      "sha256": "1718111d714030e80931daf8691627b6486f140794693eeb3d30137b337b6faa"
     }
   ]
 }
