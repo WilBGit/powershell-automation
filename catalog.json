@@ -167,6 +167,17 @@
       "tags": ["windows", "printers", "print-queues", "monitoring", "reporting"],
       "dedupe_key": "windows-print-queue-status-report",
       "sha256": "1718111d714030e80931daf8691627b6486f140794693eeb3d30137b337b6faa"
+    },
+    {
+      "id": "ps-20261215-001",
+      "slug": "report-windows-pending-reboot",
+      "title": "Report Windows pending restart indicators",
+      "purpose": "Read common Windows servicing and update reboot markers plus pending file rename operations and emit a JSON restart-indicator report without changing registry or system state",
+      "script": "scripts/report-windows-pending-reboot.ps1",
+      "created_at": "2026-12-15",
+      "tags": ["windows", "restart", "updates", "monitoring", "reporting"],
+      "dedupe_key": "windows-pending-reboot-indicators",
+      "sha256": "a2348adcd3ca62bb6bf251772df15e622d5dd41a56ae611292db658d6d85e2e4"
     }
   ]
 }

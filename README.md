@@ -105,6 +105,12 @@ pwsh -File ./scripts/test-backup-freshness.ps1 -Path ./nightly.bak -MaxAgeHours 
 pwsh -File ./scripts/report-windows-print-queue-status.ps1 -Name 'Office*' -Top 25
 ```
 
+`report-windows-pending-reboot.ps1` reads common Windows Update, servicing, and pending-file-rename restart indicators without changing registry state. The markers are informative, not a complete restart diagnosis.
+
+```powershell
+pwsh -File ./scripts/report-windows-pending-reboot.ps1
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
