@@ -111,6 +111,12 @@ pwsh -File ./scripts/report-windows-print-queue-status.ps1 -Name 'Office*' -Top 
 pwsh -File ./scripts/report-windows-pending-reboot.ps1
 ```
 
+`report-windows-bitlocker-status.ps1` reads BitLocker volume status and reports protector types only. It never emits protector IDs or recovery keys and does not change encryption or lock state. Windows and the BitLocker module are required.
+
+```powershell
+pwsh -File ./scripts/report-windows-bitlocker-status.ps1 -MountPoint 'C:' -Top 100
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

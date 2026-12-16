@@ -178,6 +178,17 @@
       "tags": ["windows", "restart", "updates", "monitoring", "reporting"],
       "dedupe_key": "windows-pending-reboot-indicators",
       "sha256": "a2348adcd3ca62bb6bf251772df15e622d5dd41a56ae611292db658d6d85e2e4"
+    },
+    {
+      "id": "ps-20261216-001",
+      "slug": "report-windows-bitlocker-status",
+      "title": "Report Windows BitLocker volume status",
+      "purpose": "Read Windows volume encryption, protection, lock, and protector-type status and emit a bounded JSON report without changing BitLocker settings or exposing protector identifiers or recovery keys",
+      "script": "scripts/report-windows-bitlocker-status.ps1",
+      "created_at": "2026-12-16",
+      "tags": ["windows", "bitlocker", "encryption", "security", "monitoring", "reporting"],
+      "dedupe_key": "windows-bitlocker-volume-status-report",
+      "sha256": "f1b83737bf4c24ecc78a2979cef16ca7122fc37c8e6b0ccb7ee49bccfa6ff818"
     }
   ]
 }
