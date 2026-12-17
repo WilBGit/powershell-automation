@@ -117,6 +117,12 @@ pwsh -File ./scripts/report-windows-pending-reboot.ps1
 pwsh -File ./scripts/report-windows-bitlocker-status.ps1 -MountPoint 'C:' -Top 100
 ```
 
+`report-microsoft-defender-health.ps1` reads selected Defender service, protection, scan-age, and signature-freshness indicators without changing settings or reporting exclusion paths. Windows and the Microsoft Defender PowerShell module are required.
+
+```powershell
+pwsh -File ./scripts/report-microsoft-defender-health.ps1
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

@@ -189,6 +189,17 @@
       "tags": ["windows", "bitlocker", "encryption", "security", "monitoring", "reporting"],
       "dedupe_key": "windows-bitlocker-volume-status-report",
       "sha256": "f1b83737bf4c24ecc78a2979cef16ca7122fc37c8e6b0ccb7ee49bccfa6ff818"
+    },
+    {
+      "id": "ps-20261217-001",
+      "slug": "report-microsoft-defender-health",
+      "title": "Report Microsoft Defender Antivirus health",
+      "purpose": "Read Windows Defender service, malware protection, real-time protection, scan age, and signature freshness indicators and emit bounded JSON without changing Defender settings or reporting exclusion paths",
+      "script": "scripts/report-microsoft-defender-health.ps1",
+      "created_at": "2026-12-17",
+      "tags": ["windows", "defender", "antivirus", "security", "monitoring", "reporting"],
+      "dedupe_key": "microsoft-defender-antivirus-health-report",
+      "sha256": "f2e10e4a388a712b884771644b6bf2e5ce8e35de8a81679f68d9ac8e436f760b"
     }
   ]
 }
