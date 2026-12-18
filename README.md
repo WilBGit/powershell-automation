@@ -123,6 +123,12 @@ pwsh -File ./scripts/report-windows-bitlocker-status.ps1 -MountPoint 'C:' -Top 1
 pwsh -File ./scripts/report-microsoft-defender-health.ps1
 ```
 
+`report-windows-smb-security-configuration.ps1` reports selected SMB server and client protocol, signing, encryption, and guest-access settings without changing them. It requires Windows and the SMB PowerShell cmdlets.
+
+```powershell
+pwsh -File ./scripts/report-windows-smb-security-configuration.ps1
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
