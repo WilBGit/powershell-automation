@@ -129,6 +129,12 @@ pwsh -File ./scripts/report-microsoft-defender-health.ps1
 pwsh -File ./scripts/report-windows-smb-security-configuration.ps1
 ```
 
+`report-windows-registry-autoruns.ps1` inventories common Run and RunOnce registry values without printing or executing their command values. It reports coarse indicators such as PowerShell, script-host, URL, and temporary-path references and requires Windows.
+
+```powershell
+pwsh -File ./scripts/report-windows-registry-autoruns.ps1 -Top 100
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

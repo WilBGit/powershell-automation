@@ -211,6 +211,17 @@
       "tags": ["windows", "smb", "networking", "security", "monitoring", "reporting"],
       "dedupe_key": "windows-smb-security-configuration-report",
       "sha256": "4c42b4aadb134a1be0d6dad1844ff3ffd03748f858f3f90df6883aeb26fc3a88"
+    },
+    {
+      "id": "ps-20261222-001",
+      "slug": "report-windows-registry-autoruns",
+      "title": "Report Windows registry autorun metadata",
+      "purpose": "Read common Windows Run and RunOnce registry locations and report autorun names, metadata, command lengths, and coarse risk indicators without emitting or executing command values",
+      "script": "scripts/report-windows-registry-autoruns.ps1",
+      "created_at": "2026-12-22",
+      "tags": ["windows", "registry", "autoruns", "startup", "security", "inventory", "reporting"],
+      "dedupe_key": "windows-registry-autorun-metadata-report",
+      "sha256": "4dccea4f7b548236a90a80d889d71e9a063075e047a800c1b62c89d8fdefd21a"
     }
   ]
 }
