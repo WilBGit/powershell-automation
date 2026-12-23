@@ -135,6 +135,12 @@ pwsh -File ./scripts/report-windows-smb-security-configuration.ps1
 pwsh -File ./scripts/report-windows-registry-autoruns.ps1 -Top 100
 ```
 
+`report-windows-dns-client-cache.ps1` reports bounded local DNS client cache records without flushing the cache or making DNS requests. It requires Windows and the DnsClient cmdlets.
+
+```powershell
+pwsh -File ./scripts/report-windows-dns-client-cache.ps1 -Name '*.example.com' -Type A -Top 50
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
