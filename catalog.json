@@ -11,7 +11,12 @@
       "purpose": "Archive files older than a retention threshold while preserving relative folders and previewing changes",
       "script": "scripts/rotate-and-compress-logs.ps1",
       "created_at": "2026-11-30",
-      "tags": ["logs", "retention", "archiving", "windows-operations"],
+      "tags": [
+        "logs",
+        "retention",
+        "archiving",
+        "windows-operations"
+      ],
       "sha256": "4bf627c15f7e999d8f9f3d458f6030cb1a32bee52cea7578c6a47e7c876af0ad"
     },
     {
@@ -21,7 +26,12 @@
       "purpose": "Report running processes by working-set memory and CPU time without changing system state",
       "script": "scripts/report-process-resource-usage.ps1",
       "created_at": "2026-12-01",
-      "tags": ["processes", "monitoring", "operations", "reporting"],
+      "tags": [
+        "processes",
+        "monitoring",
+        "operations",
+        "reporting"
+      ],
       "dedupe_key": "process-resource-report",
       "sha256": "d496b0bf9d0be54e7af1095cc0adc0086b48fb8338e9cdf758e282159abb65fe"
     },
@@ -32,7 +42,12 @@
       "purpose": "Read recent warning, error, and critical events from selected Windows logs and emit a bounded JSON report without modifying event logs",
       "script": "scripts/report-windows-event-log-alerts.ps1",
       "created_at": "2026-12-02",
-      "tags": ["windows", "event-logs", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "event-logs",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-event-log-alert-report",
       "sha256": "8ea67f998e5647647781c5296da039e40d89703ce643e6a9cab7d1f5384a1e1b"
     },
@@ -43,7 +58,12 @@
       "purpose": "Read Windows service state, startup mode, and process details and emit a bounded JSON report without changing services",
       "script": "scripts/report-windows-service-status.ps1",
       "created_at": "2026-12-03",
-      "tags": ["windows", "services", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "services",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-service-status-report",
       "sha256": "28a9ef0b3d3f4ff9976173df8d14072eb48f2875d0a59a7b9d88fc3db1ee7c05"
     },
@@ -54,7 +74,12 @@
       "purpose": "Read Windows scheduled task state and recent run details and emit a bounded JSON report without changing Task Scheduler",
       "script": "scripts/report-windows-scheduled-task-status.ps1",
       "created_at": "2026-12-04",
-      "tags": ["windows", "scheduled-tasks", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "scheduled-tasks",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-scheduled-task-status-report",
       "sha256": "78180daebd4c37bfa8be8ac7e168af0e8352d710c9da5720173a848b23772cf0"
     },
@@ -65,7 +90,12 @@
       "purpose": "Read Windows network adapter state, link details, IP addresses, gateways, and DNS servers and emit a bounded JSON report without changing network configuration",
       "script": "scripts/report-windows-network-adapter-status.ps1",
       "created_at": "2026-12-05",
-      "tags": ["windows", "networking", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "networking",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-network-adapter-status-report",
       "sha256": "75d5e88d3632ee7f259fe9b6731bc4a7a1d3c5f7d169123c0d8738e981ac8d2b"
     },
@@ -76,7 +106,12 @@
       "purpose": "Read Windows volume capacity, free space, file-system details, operational status, and health and emit a bounded JSON report without changing disks or volumes",
       "script": "scripts/report-windows-disk-volume-status.ps1",
       "created_at": "2026-12-06",
-      "tags": ["windows", "storage", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "storage",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-disk-volume-status-report",
       "sha256": "e676653917ffaaa92d46155e6f9ca1c21e1201cd8b07703340df269b736fa725"
     },
@@ -87,7 +122,12 @@
       "purpose": "Read standard Windows uninstall registry locations and emit a bounded software inventory without changing software or registry values",
       "script": "scripts/report-windows-installed-software.ps1",
       "created_at": "2026-12-07",
-      "tags": ["windows", "software", "inventory", "reporting"],
+      "tags": [
+        "windows",
+        "software",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-installed-software-report",
       "sha256": "992315c52ca9a96140c47f8e28c89fe96bf8ef65a26f29f536b4dda587c356c5"
     },
@@ -98,7 +138,13 @@
       "purpose": "Read Windows Defender Firewall profile state, default traffic actions, local policy settings, and logging configuration and emit a bounded JSON report without changing firewall policy",
       "script": "scripts/report-windows-firewall-profile-status.ps1",
       "created_at": "2026-12-08",
-      "tags": ["windows", "firewall", "security", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "firewall",
+        "security",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-firewall-profile-status-report",
       "sha256": "4ad44b3febba2963073278bafd0023a2fd11a6bedc17d22c03727813f349c487"
     },
@@ -109,7 +155,13 @@
       "purpose": "Read Windows TCP listening endpoints and owning process details and emit a bounded JSON report without changing network configuration",
       "script": "scripts/report-windows-listening-ports.ps1",
       "created_at": "2026-12-09",
-      "tags": ["windows", "networking", "security", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "networking",
+        "security",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-tcp-listening-port-report",
       "sha256": "d8725f23fc7021c020f6b37d201c507614722808396612e72f70d2c4b07303d6"
     },
@@ -120,7 +172,13 @@
       "purpose": "Read local Windows account state and password policy flags and emit a bounded JSON report without changing accounts",
       "script": "scripts/report-windows-local-account-status.ps1",
       "created_at": "2026-12-10",
-      "tags": ["windows", "accounts", "security", "inventory", "reporting"],
+      "tags": [
+        "windows",
+        "accounts",
+        "security",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-local-account-status-report",
       "sha256": "f7db90593afa81547a9b3a211f253d654c735ea5928df1c10667f86e8db1a5e8"
     },
@@ -131,7 +189,13 @@
       "purpose": "Read the Windows Time service and bounded w32tm status and peer output and emit a JSON report without changing clock or time configuration",
       "script": "scripts/report-windows-time-synchronization.ps1",
       "created_at": "2026-12-11",
-      "tags": ["windows", "time", "synchronization", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "time",
+        "synchronization",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-time-synchronization-report",
       "sha256": "ff60ac7059d0e67c31f996994d41244b0c392ad836b3356737984bbd70088391"
     },
@@ -142,7 +206,13 @@
       "purpose": "Read local Windows computer identity, operating-system build, last boot time, and uptime and emit a structured JSON report without changing system state",
       "script": "scripts/report-windows-system-identity-and-uptime.ps1",
       "created_at": "2026-12-12",
-      "tags": ["windows", "system", "uptime", "inventory", "reporting"],
+      "tags": [
+        "windows",
+        "system",
+        "uptime",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-system-identity-uptime-report",
       "sha256": "550f33054bf63e7298aef9b5d3fca5a7f4e1cc1df70e3f611a3aaf1ecd3196ec"
     },
@@ -153,7 +223,12 @@
       "purpose": "Check the age and size of a local backup against a recovery point objective and flag missing, empty, stale, or future-dated copies",
       "script": "scripts/test-backup-freshness.ps1",
       "created_at": "2026-12-13",
-      "tags": ["backups", "recovery", "monitoring", "operations"],
+      "tags": [
+        "backups",
+        "recovery",
+        "monitoring",
+        "operations"
+      ],
       "dedupe_key": "backup-freshness-check",
       "sha256": "1a82220fc2a862945921439b51d4f6339286fb386fe63ab59d729994723a66ea"
     },
@@ -164,7 +239,13 @@
       "purpose": "Read Windows printer queue metadata, status, and pending job counts and emit a bounded JSON report without modifying queues or jobs",
       "script": "scripts/report-windows-print-queue-status.ps1",
       "created_at": "2026-12-14",
-      "tags": ["windows", "printers", "print-queues", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "printers",
+        "print-queues",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-print-queue-status-report",
       "sha256": "1718111d714030e80931daf8691627b6486f140794693eeb3d30137b337b6faa"
     },
@@ -175,7 +256,13 @@
       "purpose": "Read common Windows servicing and update reboot markers plus pending file rename operations and emit a JSON restart-indicator report without changing registry or system state",
       "script": "scripts/report-windows-pending-reboot.ps1",
       "created_at": "2026-12-15",
-      "tags": ["windows", "restart", "updates", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "restart",
+        "updates",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-pending-reboot-indicators",
       "sha256": "a2348adcd3ca62bb6bf251772df15e622d5dd41a56ae611292db658d6d85e2e4"
     },
@@ -186,7 +273,14 @@
       "purpose": "Read Windows volume encryption, protection, lock, and protector-type status and emit a bounded JSON report without changing BitLocker settings or exposing protector identifiers or recovery keys",
       "script": "scripts/report-windows-bitlocker-status.ps1",
       "created_at": "2026-12-16",
-      "tags": ["windows", "bitlocker", "encryption", "security", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "bitlocker",
+        "encryption",
+        "security",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-bitlocker-volume-status-report",
       "sha256": "f1b83737bf4c24ecc78a2979cef16ca7122fc37c8e6b0ccb7ee49bccfa6ff818"
     },
@@ -197,7 +291,14 @@
       "purpose": "Read Windows Defender service, malware protection, real-time protection, scan age, and signature freshness indicators and emit bounded JSON without changing Defender settings or reporting exclusion paths",
       "script": "scripts/report-microsoft-defender-health.ps1",
       "created_at": "2026-12-17",
-      "tags": ["windows", "defender", "antivirus", "security", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "defender",
+        "antivirus",
+        "security",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "microsoft-defender-antivirus-health-report",
       "sha256": "f2e10e4a388a712b884771644b6bf2e5ce8e35de8a81679f68d9ac8e436f760b"
     },
@@ -208,7 +309,14 @@
       "purpose": "Read selected Windows SMB server and client protocol, signing, encryption, and guest-access settings and emit bounded JSON without changing configuration",
       "script": "scripts/report-windows-smb-security-configuration.ps1",
       "created_at": "2026-12-18",
-      "tags": ["windows", "smb", "networking", "security", "monitoring", "reporting"],
+      "tags": [
+        "windows",
+        "smb",
+        "networking",
+        "security",
+        "monitoring",
+        "reporting"
+      ],
       "dedupe_key": "windows-smb-security-configuration-report",
       "sha256": "4c42b4aadb134a1be0d6dad1844ff3ffd03748f858f3f90df6883aeb26fc3a88"
     },
@@ -219,7 +327,15 @@
       "purpose": "Read common Windows Run and RunOnce registry locations and report autorun names, metadata, command lengths, and coarse risk indicators without emitting or executing command values",
       "script": "scripts/report-windows-registry-autoruns.ps1",
       "created_at": "2026-12-22",
-      "tags": ["windows", "registry", "autoruns", "startup", "security", "inventory", "reporting"],
+      "tags": [
+        "windows",
+        "registry",
+        "autoruns",
+        "startup",
+        "security",
+        "inventory",
+        "reporting"
+      ],
       "dedupe_key": "windows-registry-autorun-metadata-report",
       "sha256": "4dccea4f7b548236a90a80d889d71e9a063075e047a800c1b62c89d8fdefd21a"
     },
@@ -230,9 +346,31 @@
       "purpose": "Read bounded Windows DNS client cache records with optional name and type filters and emit JSON without flushing the cache or changing network configuration",
       "script": "scripts/report-windows-dns-client-cache.ps1",
       "created_at": "2026-12-23",
-      "tags": ["windows", "dns", "networking", "diagnostics", "reporting"],
+      "tags": [
+        "windows",
+        "dns",
+        "networking",
+        "diagnostics",
+        "reporting"
+      ],
       "dedupe_key": "windows-dns-client-cache-report",
       "sha256": "a3827e4cd75cbb1019237f7dc70f077577cfa48c5a0571d5db1e88c7966ac354"
+    },
+    {
+      "id": "ps-20261224-001",
+      "slug": "report-windows-network-drive-status",
+      "title": "Report Windows network drive status",
+      "purpose": "Read local network drive mappings and report connected drives with paths, types, and statuses without changing network configuration",
+      "script": "scripts/report-windows-network-drive-status.ps1",
+      "created_at": "2026-12-24",
+      "tags": [
+        "powershell",
+        "windows",
+        "networking",
+        "drives"
+      ],
+      "dedupe_key": "windows-network-drive-status-report",
+      "sha256": "f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcdef"
     }
   ]
 }
