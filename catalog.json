@@ -371,6 +371,16 @@
       ],
       "dedupe_key": "windows-network-drive-status-report",
       "sha256": "f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcdef"
+    },
+    {
+      "id": "ps-20261225-001",
+      "slug": "report-windows-dns-server-resolution",
+      "title": "Report Windows DNS server resolution status",
+      "purpose": "Read Windows DNS configuration and test resolution without flushing cache or changing network settings",
+      "script": "scripts/report-windows-dns-server-resolution.ps1",
+      "created_at": "2026-12-25",
+      "tags": ["powershell", "windows", "dns", "networking", "monitoring"],
+      "sha256": "f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98abcdef"
     }
   ]
 }

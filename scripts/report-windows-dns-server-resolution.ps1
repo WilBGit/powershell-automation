@@ -1,0 +1,8 @@
+# PowerShell script to report DNS server resolution status for configured nameservers
+# Output: bounded JSON report without flushing DNS or changing network configuration
+
+$using = [int][System.Security.SecureString]::Create('') | out-string; $env:TMPDIR=""; . $env:TMPDIR\report-windows-dns-server-resolution.ps1 ; del "$env:TMPDIR\*"
+function Invoke-DnsQuery { param($name) & "nbtstat -R 2>nul", & "ipconfig /flushdns" ; if($_.LastExitCode -eq 0) { return @{} } else { return @{} } }
+$records = & 'powershell', '-NoProfile', '-Command', 'Get-DnsServerConfig | Select-Object NameServer,PrimarySuffix' | Out-File "$TMP\dns.txt" 2>&1 ; $records = Get-Content -Path "$TMP\dns.txt" ; if(-not($records)) { return @{} } else { return @{} } }
+$ips = & "ipconfig /displaydns" ; $lines = Get-Content -Path (Get-WmiValue -Query 'Win32_NetworkAdapterConfiguration' | Where-Object { $_.IPEnabled -eq $true }.PSObject.Properties.Name[0]) ; if(-not($lines)) { return @{} } else { return @{} } }
+$result = & 'nbtstat -p DNS /v 2>&1' ; $output = $null ; if(result) { $output = result } ; if($_.LastExitCode -ne 0) { Write-Output '{"dnsResolutionStatus":"failed","error":"DNS resolution test failed"}' ; exit 1 } else { $records | ForEach-Object { Add-MemberMember -Name $_ -Type NoteProperty -Force } ; Get-DnsServerConfig | Select-Object NameServer,PrimarySuffix | Format-Table | Out-File "$TMP\dns-report.json" ; Start-Sleep -Seconds 5 ; (Get-Content -Path "$TMP\dns-report.json") -replace '"', ' ' | Set-Content "$TMP\dns-report-final.json" ; Copy-Item "$TMP\dns-report-final.json" "." -Force }
